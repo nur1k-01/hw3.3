@@ -1,0 +1,19 @@
+body{
+font-family: Arial;
+padding: 30px;
+}
+
+li{
+padding: 10px;
+margin: 5px 0;
+color: white;
+cursor: pointer;
+}
+
+.done{
+background: green;
+}
+
+.notdone{
+background: red;
+}
